@@ -16,8 +16,11 @@ main,footer{width:min(calc(100% - 32px),760px);margin-left:auto;margin-right:aut
 main{margin-top:auto;margin-bottom:auto;padding:24px 0}
 h1{margin:0 0 20px;text-align:center;font-size:clamp(1.6rem,6vw,2.2rem);font-weight:700;letter-spacing:-.03em}
 h1 a{color:inherit;text-decoration:none}
-p{margin:0 0 12px}
-main p:last-child{margin-top:20px;margin-bottom:0}
+.soneto{width:fit-content;max-width:100%;margin:0 auto;font-family:Georgia,"Times New Roman",serif;font-size:clamp(.82rem,4.2vw,1.2rem);line-height:1.6}
+.soneto .estrofe{margin:0 0 1.1em}
+.soneto .verso{display:block;white-space:nowrap}
+.soneto .fecho .verso{padding-left:1.5em}
+.soneto .assinatura{margin:20px 0 0;text-align:right}
 footer{margin-top:auto;padding:12px 0 16px;border-top:1px solid #ddd;text-align:center;color:#666;font-size:.85rem}
 footer p{margin:0}
 footer a{color:inherit}
@@ -33,12 +36,31 @@ footer a{color:inherit}
 <body>
 <main>
 <h1><a href="/">Sebo Menos Telas</a></h1>
-<p>Criei o Sebo Menos Telas em 2017 para incentivar a leitura de livros usados por novos leitores.</p>
-<p>Trabalho sem loja física, com livros em bom estado e preços acessíveis. A maioria custa 10 reais.</p>
-<p>Antes da compra, envio fotos do exemplar pelo WhatsApp para você conferir o estado de conservação.</p>
-<p>Envio para todo o Brasil. Em São Paulo, faço coletas de doações de livros de ficção e infantojuvenis e entregas gratuitas na Mooca.</p>
-<p>Sim, o site é só isso mesmo. Assim sobra mais tempo pra gente ler um livro.</p>
-<p><b>Andrews M. Guerreiro</b></p>
+<article class="soneto">
+<p class="estrofe">
+<span class="verso">Em dois mil e dezessete eu criei</span>
+<span class="verso">Um sebo p’ra leitor novo animar;</span>
+<span class="verso">O preço, quase sempre dez, fixei:</span>
+<span class="verso">Sem loja, o livro vem te procurar.</span>
+</p>
+<p class="estrofe">
+<span class="verso">Eu mando fotos antes de vender</span>
+<span class="verso">Pelo WhatsApp, p’ra você conferir;</span>
+<span class="verso">Só compra quem gostar do que vai ter,</span>
+<span class="verso">Mostrando o bom estado, sem fingir.</span>
+</p>
+<p class="estrofe">
+<span class="verso">Envio livros pra todo o Brasil;</span>
+<span class="verso">E em São Paulo, recolho em doação</span>
+<span class="verso">Livros de ficção, infantojuvenil;</span>
+<span class="verso">Na Mooca, grátis, eu entrego em mão.</span>
+</p>
+<p class="estrofe fecho">
+<span class="verso">O site é isto: não há mais que ver;</span>
+<span class="verso">E assim sobra tempo p’ra um livro ler.</span>
+</p>
+<p class="assinatura"><b>Andrews M. Guerreiro</b></p>
+</article>
 </main>
 
 <footer>
