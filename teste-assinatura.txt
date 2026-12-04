@@ -1,2 +1,0 @@
-Teste de assinatura GPG - Fri Dec  4 08:13:22 AM -03 2026
-Teste SSH signing Fri Dec  4 08:17:28 AM -03 2026
