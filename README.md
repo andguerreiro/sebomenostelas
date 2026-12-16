@@ -1,4 +1,7 @@
-# Sebo Menos Telas
-Sebo digital de livros usados
+# Repositório migrado
 
-Acesse: [sebomenostelas.com.br](https://sebomenostelas.com.br)
+Este projeto foi migrado para um novo endereço.
+
+Acesse a versão atualizada em:
+
+https://codeberg.org/andguerreiro/sebomenostelas
