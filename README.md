@@ -1,6 +1,6 @@
 # Repositório migrado
 
-Este projeto foi migrado para um novo endereço.
+Este projeto foi migrado para o Gitlab.
 
 Acesse a versão atualizada em:
 
